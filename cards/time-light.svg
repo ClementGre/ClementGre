@@ -129,7 +129,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="204.50699999999998"
+            width="201.252"
             height="8"
             fill="#dea584"
           />
@@ -137,9 +137,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="204.50699999999998"
+            x="201.252"
             y="0"
-            width="95.139"
+            width="97.13850000000001"
             height="8"
             fill="#858585"
           />
@@ -147,9 +147,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="299.64599999999996"
+            x="298.39050000000003"
             y="0"
-            width="55.148999999999994"
+            width="56.1255"
             height="8"
             fill="#3572A5"
           />
@@ -157,9 +157,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="354.79499999999996"
+            x="354.516"
             y="0"
-            width="51.615"
+            width="50.8245"
             height="8"
             fill="#239dad"
           />
@@ -167,9 +167,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="406.40999999999997"
+            x="405.3405"
             y="0"
-            width="30.4575"
+            width="33.48"
             height="8"
             fill="#A97BFF"
           />
@@ -177,9 +177,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="436.86749999999995"
+            x="438.82050000000004"
             y="0"
-            width="26.830499999999997"
+            width="26.412"
             height="8"
             fill="#858585"
           />
@@ -195,14 +195,14 @@
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Javascript (JS, TS, TSX, Vue) - 49 hrs 40 mins
+        Javascript (JS, TS, TSX, Vue) - 51 hrs 33 mins
       </text>
     </g>
   
     <g transform="translate(25, 50)">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python - 28 hrs 48 mins
+        Python - 29 hrs 47 mins
       </text>
     </g>
   
@@ -216,7 +216,7 @@
     <g transform="translate(25, 75)">
       <circle cx="5" cy="6" r="5" fill="#A97BFF" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Kotlin - 15 hrs 53 mins
+        Kotlin - 17 hrs 46 mins
       </text>
     </g>
   
